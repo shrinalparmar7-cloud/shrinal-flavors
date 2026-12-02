@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shrinal's Flavours | Fresh, Delicious Food</title>
+  <meta name="description" content="Discover delicious food at Shrinal's Flavours. Explore our menu, today's specials and contact us to order or enquire.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/shrinals-flavours/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shrinal's Flavours | Fresh, Delicious Food">
+  <meta property="og:description" content="Good food, memorable flavours. Explore the menu at Shrinal's Flavours.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/shrinals-flavours/">
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/shrinals-flavours/images/restaurant.jpg">
+  <meta name="theme-color" content="#7b2d26">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Shrinal's Flavours",
+    "description": "A restaurant serving delicious food and memorable flavours.",
+    "url": "https://YOUR-USERNAME.github.io/shrinals-flavours/",
+    "telephone": "+91-XXXXXXXXXX",
+    "servesCuisine": ["Indian", "Gujarati", "Chinese"],
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ADD YOUR STREET ADDRESS",
+      "addressLocality": "ADD YOUR CITY",
+      "addressRegion": "Gujarat",
+      "postalCode": "ADD PIN CODE",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Mo-Su 11:00-22:00"]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Shrinal's Flavours home"><span class="brand-mark">SF</span><span>Shrinal's <b>Flavours</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#menu">Menu</a><a href="#specials">Specials</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO SHRINAL'S FLAVOURS</p>
+        <h1>Good food.<br><em>Great flavours.</em></h1>
+        <p class="hero-copy">A little taste of happiness in every bite. Explore our menu and find your next favourite.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Explore Menu</a><a class="button button-light" href="#contact">Contact Us</a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Decorative illustration of a plate of food"><div class="plate"><span>🍽️</span></div><div class="floating chilli">🌶️</div><div class="floating leaf">🌿</div></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="eyebrow">OUR STORY</p><h2>Flavour made with <em>love</em></h2>
+      <p class="section-copy">At Shrinal's Flavours, we believe every meal should feel special. Add your restaurant story here—tell visitors what makes your food, ingredients and hospitality unique.</p>
+      <div class="features"><article><span>🥬</span><h3>Fresh ingredients</h3><p>Update this with your commitment to freshness.</p></article><article><span>🍲</span><h3>Made with care</h3><p>Share how your dishes are prepared.</p></article><article><span>❤️</span><h3>Flavourful moments</h3><p>Tell guests what they can look forward to.</p></article></div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <p class="eyebrow">WHAT'S COOKING?</p><h2>Explore our <em>menu</em></h2>
+      <p class="section-copy">Sample menu items are included—replace them with your actual dishes and prices.</p>
+      <div class="menu-tools"><input id="menuSearch" type="search" placeholder="Search dishes..." aria-label="Search dishes"><div id="filters" class="filters"><button class="filter active" data-category="all">All</button><button class="filter" data-category="starters">Starters</button><button class="filter" data-category="main">Main course</button><button class="filter" data-category="drinks">Drinks</button></div></div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card" data-category="starters" data-name="crispy veg bites"><div class="dish-art">🥟</div><div><span class="tag">STARTERS</span><h3>Crispy Veg Bites</h3><p>Replace with your dish description.</p><strong>₹149</strong></div></article>
+        <article class="menu-card" data-category="main" data-name="signature masala rice"><div class="dish-art">🍛</div><div><span class="tag">MAIN COURSE</span><h3>Signature Masala Rice</h3><p>Replace with your dish description.</p><strong>₹219</strong></div></article>
+        <article class="menu-card" data-category="main" data-name="paneer delight"><div class="dish-art">🧀</div><div><span class="tag">MAIN COURSE</span><h3>Paneer Delight</h3><p>Replace with your dish description.</p><strong>₹249</strong></div></article>
+        <article class="menu-card" data-category="drinks" data-name="refreshing lemonade"><div class="dish-art">🍋</div><div><span class="tag">DRINKS</span><h3>Refreshing Lemonade</h3><p>Replace with your drink description.</p><strong>₹79</strong></div></article>
+        <article class="menu-card" data-category="starters" data-name="golden potato wedges"><div class="dish-art">🍟</div><div><span class="tag">STARTERS</span><h3>Golden Potato Wedges</h3><p>Replace with your dish description.</p><strong>₹129</strong></div></article>
+        <article class="menu-card" data-category="drinks" data-name="cold coffee"><div class="dish-art">🥤</div><div><span class="tag">DRINKS</span><h3>Cold Coffee</h3><p>Replace with your drink description.</p><strong>₹119</strong></div></article>
+      </div>
+      <p id="noResults" class="no-results" hidden>No dishes found. Try another search.</p>
+    </section>
+
+    <section class="specials section" id="specials"><div><p class="eyebrow">A LITTLE EXTRA</p><h2>Today's <em>special</em></h2><p>Feature a signature dish, combo, seasonal menu or limited-time offer here. Keep this section updated to give visitors a reason to come back.</p><a class="button button-primary" href="#contact">Ask about specials</a></div><div class="special-art">✨<br><span>Chef's<br>Special</span><br>🍽️</div></section>
+
+    <section class="contact section" id="contact"><p class="eyebrow">COME SAY HELLO</p><h2>Visit <em>us</em></h2><p class="section-copy">Add your real address, phone number and business hours below before publishing.</p>
+      <div class="contact-grid"><div><span>📍</span><h3>Our address</h3><p>ADD YOUR FULL RESTAURANT ADDRESS, CITY, GUJARAT</p></div><div><span>📞</span><h3>Call us</h3><p><a href="tel:+91XXXXXXXXXX">+91-XXXXXXXXXX</a></p></div><div><span>🕒</span><h3>Opening hours</h3><p>Update your actual opening and closing times</p></div></div>
+      <a class="button button-primary" id="whatsappLink" href="https://wa.me/91XXXXXXXXXX?text=Hello%20Shrinal's%20Flavours" target="_blank" rel="noopener">Message us on WhatsApp</a>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">SF</span><span>Shrinal's <b>Flavours</b></span></a><p>© <span id="year"></span> Shrinal's Flavours. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
